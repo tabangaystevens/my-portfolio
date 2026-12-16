@@ -1,0 +1,11 @@
+# Dependencies
+/node_modules
+
+# Build outputs & Angular cache
+/dist
+/.angular
+
+# Environment secrets & OS files
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+import { Component, input } from '@angular/core';
+import { Project } from '../data/portfolio.data';
+import { RevealDirective } from './reveal.directive';
+
+@Component({ selector: 'app-project-card', imports: [RevealDirective], template: `<article appReveal class="reveal flex min-h-[370px] flex-col justify-between border border-white/15 bg-[#0f1319] p-7 transition hover:-translate-y-1.5 hover:border-[#cbff5d]/65"><div><p class="font-mono text-[10px] uppercase tracking-[.12em] text-[#cbff5d]">{{ project().type }}</p><h3 class="mt-24 text-[clamp(1.7rem,3vw,2.5rem)] font-semibold leading-[.95] tracking-[-.07em]">{{ project().title }}</h3><p class="mt-4 max-w-md text-sm leading-6 text-[#a5a9ad]">{{ project().description }}</p><div class="mt-6 flex flex-wrap gap-2">@for (item of project().stack; track item) { <span class="border border-[#cbff5d]/25 px-2.5 py-1.5 text-[10px] text-[#d9f7a5]">{{ item }}</span> }</div></div><a class="w-fit border-b border-[#cbff5d] pb-1 text-[10px] font-extrabold uppercase tracking-[.1em] text-[#cbff5d]" [href]="project().url" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>` })
+export class ProjectCardComponent { project = input.required<Project>(); }
