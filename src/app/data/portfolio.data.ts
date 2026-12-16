@@ -6,7 +6,7 @@ export const portfolio = {
   roles: ['Software Engineer', 'Quality Engineer', 'Automation Engineer'],
   headline: 'I design dependable software and quality systems for teams that want to ship with confidence.',
   intro: 'I partner with product and engineering teams to make quality visible, delivery calmer, and customer experiences more reliable.',
-  cvPath: '/Stevens-Tabangay-CV.txt', links: { linkedin: '#', github: '#' },
+  cvPath: '/Stevens-Tabangay-CV.pdf', links: { linkedin: '#', github: '#' },
 };
 export const metrics = [['5+', 'years building quality-minded software'], ['3', 'testing layers: UI, API & integration'], ['CI/CD', 'automation built into delivery']];
 export const experience: Experience[] = [
